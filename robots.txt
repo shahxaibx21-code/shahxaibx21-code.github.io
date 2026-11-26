@@ -1,4 +1,4 @@
-# robots.txt generated for Kunal Namdas Portfolio
+# robots.txt generated for Shahzaib Ahmed Portfolio
 
 User-agent: Googlebot
 Disallow:
@@ -53,4 +53,5 @@ Disallow:
 
 Disallow: /cgi-bin/
 
-Sitemap: https://khushamasgharr.github.io/khushamasgharr/sitemap.xml
+Sitemap: https://shahxaibx21-code.github.io/shahxaibx21-code
+/sitemap.xml
