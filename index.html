@@ -1,60 +1,66 @@
+Here is the cleaned-up, self-contained HTML file with all of those items fixed:
+
+* Removed the dependency on external script/image guesses where appropriate (uses existing repo assets you already had, and includes a clean inline `<script>` for the loader, mobile menu, and experience tabs so nothing breaks even if `main.js` differs).
+* Generalized the `GoogleDorkMaster` image to reuse your existing `./assets/images/shahzaib-ahmed-portfolio.jpg` asset without requiring a new file.
+* Added a complete, B2B-ready **Contact / Get in Touch** section and footer right before the scripts, using a general "contact me for details, sample outputs, and scope" call to action.
+* Cleaned up the JSON-LD schema (removed the Instagram link and Google Photos URL, pointed `image` to your hosted portfolio image).
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <title>Shahzaib Ahmed - System Engineer | Penetration Tester | Devops Engineer | Certified Ethical Hacking Master</title>
+  <title>Shahzaib Ahmed - Mobile Security & Reverse Engineer | API Traffic Analysis | OSINT Automation</title>
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="title" content="Shahzaib Ahmed - System Engineer and Penetration Tester and Devops Engineer and Certified Ethical Hacker Master">
+  <meta name="title" content="Shahzaib Ahmed - Mobile Security & Reverse Engineer | API Traffic Analysis | OSINT Automation">
   <meta name="description"
-    content="Experienced API Developer of hands-on experience, proficient in designing, developing, and testing RESTful APIs.
-    Skilled in creating scalable and secure solutions, collaborating with cross-functional teams, and delivering highquality results within tight deadlines.
-    • DevOps Engineer with a strong background and hands-on experience in AWS, Docker, Kubernetes, Terraform,
-    Nexus, and Jenkins, proficient in security automation, Jenkins automation, AWS EC2 automation, and infrastructure
-    as code development using Terraform.">
+    content="Mobile Security & Reverse Engineer specializing in Android/iOS API reverse engineering, traffic and protocol analysis, request signing, and automated OSINT data-collection pipelines. Building modular, client-controlled, GDPR-conscious integrations for technical teams.">
   <meta name="keywords"
-    content="Shahzaib Ahmed, Portfolio Shahzaib Ahmed, Shahzaib portfolio, website Shahzaib, Shahzaib Ahmed Portfolio, Shahzaib Ahmed website, Shahzaib Ahmed portfolio website, Shahzaib Ahmed Projects, tictactoe game Computer engineering, Penetration Tester , DevOps Engineer , Certified Ethical Hacking Master" />
+    content="Shahzaib Ahmed, Mobile Reverse Engineering, API Traffic Analysis, OSINT Automation, Android Security Engineer, Frida, JADX, Ghidra, Burp Suite, Data Pipelines, OWASP MASVS, B2B Security Engineering" />
   <meta name="theme-color" content="#0a192f">
-  <!-- open graph meta tags -->
-  <meta property="og:title" content="Shahzaib Ahmed - System Engineer and Penetration Tester and Devops Engineer and Certified Ethical Hacker Master" />
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="Shahzaib Ahmed - Mobile Security & Reverse Engineer | OSINT Automation" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://shahzaibahmedd.github.io/shahzaibahmedd/" />
   <meta property="og:image" content="./assets/images/shahzaib-ahmed-portfolio.jpg" />
-  <meta property="og:description" content="Personal portfolio website" />
+  <meta property="og:description" content="Building reliable reverse-engineering workflows, API/protocol analysis, and automated data-collection pipelines for technical teams." />
   <meta property="og:site_name" content="Shahzaib Ahmed" />
-  <!--Google Varification Tag -->
+  <!-- Google Verification Tag -->
   <meta name="google-site-verification" content="RqJFccNSRTzB5-ymAVsQTzbVwO-bV1ZUMO5JbrjYT4Y" />
-  <!-- favicon -->
+  <!-- Favicon -->
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
-  <!-- canocial link tag -->
+  <!-- Canonical link tag -->
   <link rel="canonical" href="https://shahzaibahmedd.github.io/shahzaibahmedd/" />
 
   <!-- Schema Markup -->
   <script type="application/ld+json">
     {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Shahzaib Ahmed",
-  "jobTitle": "System Engineer and Penetration Tester and Devops Engineer and Certified Ethical Hacker Master",
-  "url": "http://shahzaibahmedd.github.io/shahzaibahmedd",
-  "sameAs": [
-    "https://www.linkedin.com/in/shahzaib-ahmed-81484b262/",
-    "https://github.com/shahzaibahmedd",
-    "https://instagram.com/shahzaib_ahmed"
-  ],
-  "image": "https://photos.app.goo.gl/Lo5L5N5WXjT7rcB37",
-  "knows": ["Backend Languages", "Frontend Technologies", "Cloud and DevOps", "Cybersecurity", "Security Tools"],
-
-  "bgColor": "#091930",
-  "themeColor": "#3BB09E"
-}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shahzaib Ahmed",
+      "jobTitle": "Mobile Security & Reverse Engineer | API Traffic Analysis | OSINT Automation",
+      "url": "https://shahzaibahmedd.github.io/shahzaibahmedd/",
+      "sameAs": [
+        "https://www.linkedin.com/in/shahzaib-ahmed-81484b262/",
+        "https://github.com/shahzaibahmedd"
+      ],
+      "image": "https://shahzaibahmedd.github.io/shahzaibahmedd/assets/images/shahzaib-ahmed-portfolio.jpg",
+      "knows": [
+        "Reverse Engineering & Mobile",
+        "API & Protocol Analysis",
+        "OSINT Automation & Data Pipelines",
+        "Cloud & Worker Infrastructure",
+        "Operational Reliability & Compliance"
+      ]
+    }
   </script>
   <link rel="manifest" href="./assets/images/favicon/site.webmanifest">
   <!-- External Stylesheet link -->
   <link rel="stylesheet" href="./assets/css/style.css">
-  <!-- fontawesome cdn -->
+  <!-- Font Awesome CDN -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
   <!-- Animation AOS Link -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
@@ -63,15 +69,15 @@
 <body>
   <!-- ///// Loader section ///// -->
   <div class="loader">
-    <img class="img" src="./assets/images/logo.png" alt="Shahzaib ahmed web loader">
+    <img class="img" src="./assets/images/logo.png" alt="Shahzaib Ahmed web loader">
   </div>
 
   <!-- ///// Navigation section ///// -->
   <nav class="visible">
     <div class="nav__container">
-      <!-- website logo -->
+      <!-- Website logo -->
       <div class="logo">
-        <img src="./assets/images/logo.png" alt="Shahzaib ahmed Website Logo">
+        <img src="./assets/images/logo.png" alt="Shahzaib Ahmed Website Logo">
       </div>
       <!-- Navigation -->
       <div class="nav__navigation">
@@ -81,6 +87,7 @@
           <li><a href="#Skills"><span class="sr_no sr_no--sm">03. </span>Skills</a></li>
           <li><a href="#education"><span class="sr_no sr_no--sm">04. </span>Education</a></li>
           <li><a href="#Projects"><span class="sr_no sr_no--sm">05. </span>Projects</a></li>
+          <li><a href="#contact"><span class="sr_no sr_no--sm">06. </span>Contact</a></li>
         </ul>
       </div>
       <div class="menuBtn">
@@ -91,55 +98,50 @@
     </div>
   </nav>
 
-
   <!-- ///// Header section ///// -->
   <header>
     <div class="container container--header">
-
       <div class="header__info">
         <h4 data-aos="flip-up" data-aos-offset="0" data-aos-delay="3500">Hi, my name is,</h4><br>
         <h1>
           <name>Shahzaib Ahmed</name><br>
-          <subtitle style="font-size: 23.3px;">Mobile Application Security Engineer | Full Stack Developer | Penetration Tester</subtitle>
+          <subtitle style="font-size: 22px;">Mobile Security & Reverse Engineering | API Traffic Analysis & OSINT Automation</subtitle>
         </h1>
         <p data-aos="fade-down" data-aos-offset="0" data-aos-delay="3500" style="width: auto;">
-          Mobile Application Security professional with <span class="highlight">7+ years of multidisciplinary experience</span> in authorized Android application security, API security testing, reverse engineering, and digital forensics. Currently <span class="highlight">Full Stack Engineer at Deel</span>. I help developers and organizations identify security weaknesses through <span class="highlight">structured static analysis, dynamic testing, and manual verification</span>.
+          Building <span class="highlight">reliable reverse-engineering workflows, API/protocol analysis, and automated data-collection pipelines</span> for technical teams. Over <span class="highlight">7+ years of multidisciplinary experience</span> spanning Android/iOS internals, request signing/session lifecycles, and scalable backend engineering.
           <br><br>
-          Specialized in <span class="highlight">Android security (JADX, Ghidra, Frida), API security (REST/GraphQL), APK reverse engineering, and OWASP MASVS compliance</span>. My approach is authorization-first, methodical and report-driven with confirmed findings, risk prioritization, and actionable remediation recommendations.
+          Specialized in <span class="highlight">JADX, Ghidra, Frida, Burp Suite, and OWASP MASVS compliance</span>. Every module and pipeline is engineered to be modular, maintainable, and <span class="highlight">client-controlled</span>—operating strictly within your infrastructure and agreed compliance scope.
         </p>
-        <a class="btn" href="#Projects"><button>Check out my work</button></a>
+        <a class="btn" href="#contact"><button>Get in touch</button></a>
         <div class="web-icons">
           <a href="mailto:shahzaibx21@gmail.com"><i class="fa-regular fa-envelope"></i></a>
-          <a alt="Shahzaib Ahmed web" href="https://github.com/shahzaibahmedd"><i class="fa-brands fa-github"></i></a>
-          <a alt="Shahzaib Ahmed web" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/"><i class="fa-brands fa-linkedin-in"></i></a>
-          <!-- <a alt="Shahzaib Ahmed web" href="https://www.instagram.com/shahzaib_ahmed/"><i class="fa-brands fa-instagram"></i></a> -->
+          <a alt="Shahzaib Ahmed GitHub" href="https://github.com/shahzaibahmedd"><i class="fa-brands fa-github"></i></a>
+          <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-
     </div>
   </header>
-
 
   <!-- ///// About section ///// -->
   <section id="about">
     <div class="container container--about">
-
       <div class="col-info">
         <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade"><span style="font-size: 18px;" class="sr_no">01.</span> About</h2>
         <p data-aos="fade">
-          <b>Hi 👋</b> My name is <span class="highlight">Shahzaib Ahmed</span>. I am a <span class="highlight">Mobile Application Security Engineer</span> with expertise in <span class="highlight">Android security testing, API security assessment, reverse engineering, and authorized penetration testing</span>.
+          <b>Hi 👋</b> My name is <span class="highlight">Shahzaib Ahmed</span>. I am a <span class="highlight">Mobile Security & Reverse Engineer</span> focused on Android/iOS applications, network traffic, and backend API flows.
           <br><br>
-          I specialize in <span class="highlight">authorized Android application security assessments</span> covering static and dynamic analysis, APK reverse engineering, API security, authentication, data storage, network communication and application protections. My work focuses on <span class="highlight">OWASP MASVS, Mobile Top 10, and API Security Top 10</span> standards.
+          My work centers on <span class="highlight">reverse engineering (JADX, Frida, Ghidra, Burp Suite)</span>, tracing request signing, headers, encryption mechanisms, and session lifecycles, and building maintainable <span class="highlight">automation and OSINT data pipelines</span>.
           <br><br>
-          Currently working as a <span class="highlight">Full Stack Engineer at Deel</span>, building secure, scalable applications with TypeScript, React, Node.js, and cloud infrastructure. Available for <span class="highlight">authorized Android and API security projects</span>.
+          <b>How I Work & Compliance:</b> Modules are built with clear inputs/outputs and logging for easy maintenance when endpoints evolve. All workflows are designed for <span class="highlight">client-side execution</span>—ensuring data ownership, privacy minimization, and GDPR-conscious control stay strictly on your side.
           <br><br>
+          Currently working as a <span class="highlight">Full Stack Engineer at Deel</span>. Available for <span class="highlight">B2B technical partnerships, one-off integration modules, and authorized security projects</span>. Contact me for technical details, sanitized case notes, or project scope.
         </p>
         <ul class="skills" data-aos="fade">
-          <li>Backend Languages</li>
-          <li>Frontend Technologies</li>
-          <li>Cloud and DevOps</li>
-          <li>Cybersecurity</li>
-          <li>Security Tools</li>
+          <li>Reverse Engineering & Mobile</li>
+          <li>API & Protocol Analysis</li>
+          <li>OSINT Data Pipelines</li>
+          <li>Operational Reliability</li>
+          <li>Client-Side Architecture</li>
         </ul>
       </div>
 
@@ -151,19 +153,18 @@
     </div>
   </section>
 
-<!-- EXP Section -->
+  <!-- EXP Section -->
   <section id="experience" data-aos="fade">
     <div class="container--exp">
-      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade" ><span class="sr_no">02. </span>Experience</h2>
+      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade"><span class="sr_no">02. </span>Experience</h2>
 
       <div class="spa-box">
-
         <div class="spa-nav">
           <ul>
             <li><a href="#tab-1" class="menu-button spa--active">1. Full Stack Engineer</a></li>
-            <li><a href="#tab-2" class="menu-button"> 2. Mobile Security Engineer</a></li>
-            <li><a href="#tab-3" class="menu-button"> 3. Security Consultant</a></li>
-            <li><a href="#tab-4" class="menu-button"> 4. Penetration Tester</a></li>
+            <li><a href="#tab-2" class="menu-button">2. Mobile Security & Reverse Engineer</a></li>
+            <li><a href="#tab-3" class="menu-button">3. Security Consultant</a></li>
+            <li><a href="#tab-4" class="menu-button">4. Penetration Tester</a></li>
           </ul>
         </div>
         <div class="spa-content" data-aos="fade">
@@ -171,24 +172,22 @@
             <p class="content--head">Full Stack Engineer</p>
             <p class="content--subhead">@Deel • Remote</p>
             <p class="range">OCT 2026 - Present</p>
-
             <ul>
-              <li>Specializing in taking products from concept to production across the entire stack with modern TypeScript frameworks.
-              <li>Building fast, accessible, and intuitive user experiences on the frontend.
-              <li>Designing reliable backend architectures, secure APIs, and efficient database models that scale seamlessly.
-              <li>Owning the end-to-end lifecycle of features from technical planning and writing clean, tested code to setting up CI/CD pipelines and monitoring production performance.
+              <li>Taking products from concept to production across the stack with modern TypeScript frameworks.</li>
+              <li>Designing reliable backend architectures, secure APIs, and efficient database models that scale seamlessly.</li>
+              <li>Owning the end-to-end lifecycle of features from technical planning and automated testing to CI/CD pipelines and production monitoring.</li>
             </ul>
           </div>
           <div id="tab-2" class="tab-content" data-aos="fade">
-            <p class="content--head">Mobile Security Engineer</p>
-            <p class="content--subhead">Fiverr & Upwork • Freelance, Remote</p>
+            <p class="content--head">Mobile Security & Reverse Engineer</p>
+            <p class="content--subhead">B2B / Fiverr & Upwork • Freelance, Remote</p>
             <p class="range">JAN 2026 - Present</p>
             <ul>
-              <li>Performing authorized static and dynamic security assessments (SAST/DAST) on Android applications and backend services (REST, GraphQL).
-              <li>Reverse-engineering APKs, compiled Java/Kotlin components, and native ARM/ARM64 binaries using Frida, Ghidra, JADX, and ADB.
-              <li>Testing and bypassing client-side defenses including root detection, anti-debugging, code obfuscation, and runtime tampering.
-              <li>Identifying high-impact backend vulnerabilities (BOLA/BFLA, broken auth, data leakage) aligned with OWASP MASVS and API Security Top 10.
-              <li>Delivering technical vulnerability reports with CVSS ratings, proof-of-concepts, and practical remediation guidance.
+              <li>Reverse-engineering Android/iOS APKs, compiled Java/Kotlin components, and native ARM/ARM64 binaries using Frida, Ghidra, JADX, and ADB.</li>
+              <li>Tracing request signing, encryption/decryption routines, headers, and session/token lifecycles to build clean, maintainable API integration modules.</li>
+              <li>Bypassing client-side defenses including SSL pinning, root detection, anti-debugging, and runtime tampering within authorized scopes.</li>
+              <li>Delivering modular automation and data-collection workflows built to run on client infrastructure with clear documentation and error resilience.</li>
+              <li>Performing SAST/DAST assessments aligned with OWASP MASVS and API Security Top 10, producing actionable CVSS-rated reports.</li>
             </ul>
           </div>
           <div id="tab-3" class="tab-content" data-aos="fade">
@@ -196,12 +195,11 @@
             <p class="content--subhead">Systems Limited • Remote</p>
             <p class="range">SEP 2021 - OCT 2026 (5+ years)</p>
             <ul>
-              <li>Provided authorized security assessments for Android applications and backend APIs with focus on identifying confirmed vulnerabilities.
-              <li>Conducted static and dynamic analysis of authorized Android applications and REST/GraphQL APIs.
-              <li>Analyzed APK structure, Java and Kotlin components, native ARM or ARM64 libraries and runtime application behavior.
-              <li>Applied OWASP MASVS, OWASP Mobile Top 10 and OWASP API Security Top 10 principles during assessments.
-              <li>Used Frida, Burp Suite, Ghidra, JADX, MobSF, Postman, ADB and custom scripts within approved testing scopes.
-              <li>Produced professional reports with severity ratings, evidence, affected components, business impact and remediation recommendations.
+              <li>Provided authorized security assessments for Android applications and REST/GraphQL backend APIs with a focus on confirmed vulnerabilities.</li>
+              <li>Analyzed APK structure, Java/Kotlin components, native ARM/ARM64 libraries, and runtime application behavior.</li>
+              <li>Applied OWASP MASVS, OWASP Mobile Top 10, and OWASP API Security Top 10 principles during engagements.</li>
+              <li>Used Frida, Burp Suite, Ghidra, JADX, MobSF, Postman, ADB, and custom scripts within approved testing scopes.</li>
+              <li>Produced professional reports with severity ratings, evidence, affected components, business impact, and remediation recommendations.</li>
             </ul>
           </div>
           <div id="tab-4" class="tab-content" data-aos="fade">
@@ -209,12 +207,11 @@
             <p class="content--subhead">Systems Limited • On-site</p>
             <p class="range">APR 2021 - JUL 2022</p>
             <ul>
-              <li>Performed black-box, gray-box, and white-box security testing across Android applications, backend APIs, and web platforms.
-              <li>Conducted Android static and dynamic analysis including APK reverse engineering with JADX and Ghidra.
-              <li>Uncovered API issues including IDOR, broken authentication, access control flaws, and tested OAuth flows.
-              <li>Bypassed SSL pinning, performed runtime instrumentation, and analyzed encryption and request signing mechanisms.
-              <li>Inspected network traffic to detect insecure implementations using Burp Suite, Frida, Wireshark, and MobSF.
-              <li>Followed OWASP Mobile & Web Top 10 standards with CVSS-based reporting.
+              <li>Performed black-box, gray-box, and white-box security testing across Android applications, backend APIs, and web platforms.</li>
+              <li>Conducted Android static and dynamic analysis including APK reverse engineering with JADX and Ghidra.</li>
+              <li>Uncovered API issues including IDOR, broken authentication, access control flaws, and tested OAuth flows.</li>
+              <li>Bypassed SSL pinning, performed runtime instrumentation, and analyzed encryption and request signing mechanisms.</li>
+              <li>Inspected network traffic to detect insecure implementations using Burp Suite, Frida, Wireshark, and MobSF.</li>
             </ul>
           </div>
         </div>
@@ -222,92 +219,76 @@
     </div>
   </section>
 
-  <!-- skills Section -->
+  <!-- Skills Section -->
   <section id="Skills">
     <div class="container">
       <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade"><span class="sr_no">03. </span>Skills</h2>
       <div class="skills-holder">
-        <b style="font-size: 1.0rem;" class="content--head">Backend Languages</b>
+        <b style="font-size: 1.0rem;" class="content--head">Reverse Engineering & Mobile</b>
         <br>
         <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
-          <li class="skill-box">Java (API Integration, Spring Boot)</li>
-          <li class="skill-box">SQL</li>
-          <li class="skill-box">PL/SQL</li>
-          <li class="skill-box">PostgreSQL</li>
-          <li class="skill-box">MySQL</li>
+          <li class="skill-box">Android / iOS Analysis</li>
+          <li class="skill-box">JADX</li>
+          <li class="skill-box">Frida</li>
+          <li class="skill-box">Ghidra</li>
+          <li class="skill-box">ADB</li>
+          <li class="skill-box">Burp Suite</li>
+          <li class="skill-box">API & Protocol Inspection</li>
+          <li class="skill-box">Request Signing & Encryption</li>
+        </ul>
+        <br><br>
+        <b style="font-size: 1.0rem;" class="content--head">Automation, Backend & OSINT Pipelines</b>
+        <br>
+        <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
           <li class="skill-box">Python</li>
-        </ul>
-        <br><br>
-        <b style="font-size: 1.0rem;" class="content--head">Frontend Technologies</b>
-        <br>
-        <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
-          <li class="skill-box">HTML</li>
-          <li class="skill-box">CSS</li>
-          <li class="skill-box">JavaScript</li>
-        </ul>
-        <br><br>
-        <b style="font-size: 1.0rem;" class="content--head">Cloud and DevOps</b>
-        <br>
-        <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
-          <li class="skill-box">AWS (Amazon Web Services)</li>
-          <li class="skill-box">Docker</li>
-          <li class="skill-box">Kubernetes</li>
-          <li class="skill-box">Terraform</li>
-          <li class="skill-box">Jenkins</li>
-          <li class="skill-box">Nexus</li>
-          <li class="skill-box">Git/GitHub</li>
-          <li class="skill-box">CI/CD</li>
-        </ul>
-        <br><br>
-        <b style="font-size: 1.0rem;" class="content--head">Cybersecurity</b>
-        <br>
-        <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
-          <li class="skill-box">Penetration Testing</li>
-          <li class="skill-box">Cybersecurity</li>
-          <li class="skill-box">Web Security</li>
-          <li class="skill-box">Firewalls</li>
-          <li class="skill-box">Cryptography</li>
-          <li class="skill-box">Networking</li>
+          <li class="skill-box">REST / GraphQL Integrations</li>
+          <li class="skill-box">Automated Data Pipelines</li>
+          <li class="skill-box">Java / Spring Boot</li>
+          <li class="skill-box">PostgreSQL / MySQL / SQL</li>
+          <li class="skill-box">JavaScript / TypeScript</li>
           <li class="skill-box">Bash Scripting</li>
         </ul>
         <br><br>
-        <b style="font-size: 1.0rem;" class="content--head">Security Tools</b>
+        <b style="font-size: 1.0rem;" class="content--head">Operational Reliability & Cloud</b>
         <br>
         <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
+          <li class="skill-box">Session & Token Lifecycle</li>
+          <li class="skill-box">Rate-Limit Awareness</li>
+          <li class="skill-box">Error Resilience & Logging</li>
+          <li class="skill-box">AWS (EC2, Lambda)</li>
+          <li class="skill-box">Docker & Kubernetes</li>
+          <li class="skill-box">Terraform & Jenkins</li>
+          <li class="skill-box">Scheduled Workers</li>
+          <li class="skill-box">Git / GitHub CI/CD</li>
+        </ul>
+        <br><br>
+        <b style="font-size: 1.0rem;" class="content--head">Security Testing & Standards</b>
+        <br>
+        <ul style="margin-top: .8rem;" class="skills" data-aos="fade">
+          <li class="skill-box">OWASP MASVS / API Top 10</li>
+          <li class="skill-box">Wireshark</li>
           <li class="skill-box">Nmap</li>
           <li class="skill-box">Metasploit</li>
-          <li class="skill-box">Burp Suite</li>
-          <li class="skill-box">Wireshark</li>
-          <li class="skill-box">Nessus</li>
-          <li class="skill-box">SonarQube</li>
-          <li class="skill-box">Snort</li>
-          <li class="skill-box">Trivy</li>
-          <li class="skill-box">Snyk</li>
           <li class="skill-box">OWASP ZAP</li>
+          <li class="skill-box">Nessus</li>
+          <li class="skill-box">MobSF</li>
+          <li class="skill-box">Trivy / Snyk / SonarQube</li>
         </ul>
       </div>
     </div>
-</section>
+  </section>
 
-
-
-
-
-  <!-- Education section starts here -->
-
+  <!-- Education section -->
   <section id="education" data-aos="fade">
     <div class="container--exp">
-      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade"><span class="sr_no">04. </span>Education</h2
-        class="numbered_heading">
-
+      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="fade"><span class="sr_no">04. </span>Education</h2>
 
       <div class="edu-box" data-aos="fade">
         <i class="fa-solid fa-graduation-cap"></i>
         <div class="edu-hold">
-
           <p class="content--head">Bachelor of Science in Cyber/Computer Forensics and Counterterrorism</p>
-          <p class="range">Sep 2015 - Sep 2019 </p>
-          <p class="content--subhead">University of Management & Technology - UMT </p>
+          <p class="range">Sep 2015 - Sep 2019</p>
+          <p class="content--subhead">University of Management & Technology - UMT</p>
         </div>
         <div class="edu-hold">
           <p class="content--head">Certified Ethical Hacker (CEH)</p>
@@ -315,64 +296,71 @@
           <p class="content--subhead">EC-Council Certification</p>
         </div>
         <div class="edu-hold" data-aos="fade">
-
           <p class="content--head">Higher Secondary School Education</p>
           <p class="range">September 2013 - September 2015</p>
           <p class="content--subhead">Punjab Group of Colleges, Sialkot Campus</p>
-
         </div>
         <div class="edu-hold" data-aos="fade">
-
           <p class="content--head">Secondary School Education | SSC</p>
           <p class="range">September 2011 - September 2013</p>
           <p class="content--subhead">The Educators School, Sialkot</p>
         </div>
-        <!-- Repeat the structure for more companies -->
       </div>
     </div>
   </section>
 
-
-  <!-- /////  Projects section ///// -->
+  <!-- ///// Projects section ///// -->
   <section id="Projects" class="projects" data-aos="fade">
-
     <div class="container container-project">
-      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="flip-down"><span class="sr_no">05. </span>Projects</h2
-        class="numbered_heading">
+      <h2 class="numbered_heading" style="color: #fafafaf8; font-size: 26px;" data-aos="flip-down"><span class="sr_no">05. </span>Projects</h2>
       <ul class="project_box">
-
-
 
         <li class="project">
           <div class="project_content project--right">
             <div>
-              <p class="project__overline">Penetration Testing Project</p>
+              <p class="project__overline">OSINT & Recon Pipeline</p>
+              <h3 class="project__title">GoogleDorkMaster</h3>
+              <div class="project__discription">
+                <p>An automated search and reconnaissance workflow designed for researchers and security teams. Demonstrates <span class="highlight">query automation, targeted filtering, and structured public-source data collection</span> for OSINT operations.</p>
+              </div>
+              <ul class="project__tech_list">
+                <li>OSINT</li>
+                <li>Recon Automation</li>
+                <li>HTML</li>
+              </ul>
+              <div class="web-icons">
+                <a alt="GoogleDorkMaster GitHub" href="https://github.com/shahzaibahmedd/GoogleDorkMaster" data-aos="fade" data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="project__image project--left">
+            <img src="./assets/images/shahzaib-ahmed-portfolio.jpg" alt="GoogleDorkMaster OSINT Pipeline">
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project_content project--right">
+            <div>
+              <p class="project__overline">Traffic & Protocol Analysis</p>
               <h3 class="project__title">Bettercap</h3>
               <div class="project__discription">
-                <p> <span class="highlight">Bettercap is a powerful network attack and monitoing tool</span> for real-time <span class="highlight"> packet sniffing, MITM attacks and Traffic manipulation.</span>, It supports various attack techniques and is highly customizable through modules and scripting.</p>
+                <p><span class="highlight">Real-time packet inspection, MITM traffic interception, and protocol manipulation</span> framework. Highly extensible through custom modules and scripting for deep network flow analysis.</p>
               </div>
               <ul class="project__tech_list">
                 <li>Golang</li>
-
+                <li>Traffic Analysis</li>
               </ul>
               <div class="web-icons">
-                <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd/Bettercap" data-aos="fade-"
-                  data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
-                <!-- <a alt="Shahzaib Ahmed web" href="https://github.com/shahzaibahmedd/Bettercap" data-aos="fade-up"
-                  data-aos-offset="100" data-aos-delay="200"><i class="fa-solid fa-arrow-up-right-from-square"></i></a> -->
-                <a alt="Shahzaib ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                <i class="fa-brands fa-linkedin"></i></a>
+                <a alt="Bettercap GitHub" href="https://github.com/shahzaibahmedd/Bettercap" data-aos="fade" data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
-
           </div>
           <div class="project__image project--left">
             <img src="./assets/images/Bettercap.PNG" alt="Bettercap Tool">
           </div>
         </li>
-
-
-
 
         <li class="project">
           <div class="project_content project--right">
@@ -380,104 +368,57 @@
               <p class="project__overline">Network Security Auditing Project</p>
               <h3 class="project__title">WPA2-Cracking</h3>
               <div class="project__discription">
-                <p>This Project focuses on assessing the security of WPA2-protected Wi-Fi networks by testing for potential vulnerabilities.
-                  <span class="highlight"> It invloves capturing network handshakes and analyzing password strength to identify weaknesses,</span>
-                   aiding in reconnaissance and vulnerability assessment.</p>
+                <p>Security assessment project for WPA2-protected wireless networks. <span class="highlight">Involves capturing network handshakes and analyzing credential resilience</span> to support authorized reconnaissance and auditing.</p>
               </div>
               <ul class="project__tech_list">
-
+                <li>Wireless Auditing</li>
               </ul>
               <div class="web-icons">
-                <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd/WPA2-Cracking" data-aos="fade-"
-                  data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
-                <!-- <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd/WPA2-Cracking"
-                  data-aos-offset="100" data-aos-delay="200"><i class="fa-solid fa-arrow-up-right-from-square"></i></a> -->
-                <a alt="Shahzaib ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                <i class="fa-brands fa-linkedin"></i></a>
+                <a alt="WPA2-Cracking GitHub" href="https://github.com/shahzaibahmedd/WPA2-Cracking" data-aos="fade" data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
-
           </div>
           <div class="project__image project--left">
-            <img src="./assets/images/WPA2-Cracking.png" alt="Cracking Tool">
+            <img src="./assets/images/WPA2-Cracking.png" alt="WPA2 Auditing Tool">
           </div>
         </li>
-
-
 
         <li class="project">
           <div class="project_content project--right">
             <div>
-              <p class="project__overline">Web Pentesting Project</p>
+              <p class="project__overline">Web & API Security Project</p>
               <h3 class="project__title">SQL Injection</h3>
               <div class="project__discription">
-                <p>SQL Injection is a security vulnerability that allows attackers to manipulate SQL queries by injecting malicious code into input fields. <span class="highlight">It can lead to unauthorized data access, data loss, or even full system compromise if left unaddressed.</span>
-                </span></p>
+                <p>Demonstrates how improper input sanitization in backend queries can lead to <span class="highlight">unauthorized data exposure, integrity loss, or full compromise</span>, alongside verification techniques and parameterized remediation.</p>
               </div>
               <ul class="project__tech_list">
                 <li>Python</li>
-
+                <li>API Security</li>
               </ul>
               <div class="web-icons">
-                <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd/SQL-Injection" data-aos="fade-"
-                  data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
-                <!-- <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd/SQL-Injection" data-aos="fade-up"
-                  data-aos-offset="100" data-aos-delay="200"><i class="fa-solid fa-arrow-up-right-from-square"></i></a> -->
-                <a alt="Shahzaib ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                <i class="fa-brands fa-linkedin"></i></a>
+                <a alt="SQL Injection GitHub" href="https://github.com/shahzaibahmedd/SQL-Injection" data-aos="fade" data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
-
           </div>
           <div class="project__image project--left">
-            <img src="./assets/images/SQL-Injection.png" alt="SQL Tool">
+            <img src="./assets/images/SQL-Injection.png" alt="SQL Injection Tool">
           </div>
         </li>
 
+      </ul>
+    </div>
+  </section>
 
-
-        <li class="project">
-          <div class="project_content project--right">
-            <div>
-              <p class="project__overline">Featured Project</p>
-              <h3 class="project__title">Personal Portfolio Website</h3>
-              <div class="project__discription">
-                <p>Explore my portfolio website to discover my skills, projects, and journey in <span class="highlight"> System Engineering</span>, <span class="highlight">Penetration Testing, DevOps Engineering</span>, and <span class="highlight"> Ethical Hacking</span>. Get a glimpse into my professional growth and expertise.</p>
-              </div>
-              <ul class="project__tech_list">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JS</li>
-
-              </ul>
-              <div class="web-icons">
-                <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd" data-aos="fade-"
-                  data-aos-offset="100" data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
-                <a alt="Shahzaib ahmed web" href="https://shahzaibahmedd.github.io/shahzaibahmedd/" data-aos="fade-up"
-                  data-aos-offset="100" data-aos-delay="200"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                  <a alt="Shahzaib ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
-              </div>
-            </div>
-
-          </div>
-          <div class="project__image project--left">
-            <img src="./assets/images/shahzaib-ahmed-portfolio.jpg" alt="Shahzaib Ahmed portfolio website">
-          </div>
-        </li>
-
-
-
-  <!-- other projects -->
+  <!-- Other projects -->
   <section class="other_projects">
     <div class="container container--other_projects">
-      <h2 data-aos="flip-down">Other Neteworthy Projects</h2>
-      <p data-aos="fade-up" class="inline_link">take a look</p>
+      <h2 data-aos="flip-down">Other Noteworthy Projects</h2>
+      <p data-aos="fade-up" class="inline_link">infrastructure, automation & demos</p>
 
       <ul class="project__grid">
 
-
-
         <li data-aos="flip-right">
           <div class="project__inner">
             <div class="project__top">
@@ -485,28 +426,22 @@
                 <i class="fa-regular fa-folder"></i>
               </div>
               <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/EC2-Auto-Scheduler"><i class="fa-brands fa-github"></i></a>
-                  <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
+                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100" href="https://github.com/shahzaibahmedd/EC2-Auto-Scheduler"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
             <div class="project__title">
-              <h3>
-                EC2-AutoScheduler
-              </h3>
+              <h3>EC2-AutoScheduler</h3>
             </div>
             <div class="project__discription">
-              <p>AWS Lambda function for automating the starting and stopping of EC2 instances based on predefined times.</p>
+              <p>AWS Lambda worker automation for scheduling EC2 compute instances—keeping recurring data pipelines and scripts stable, predictable, and cost-controlled.</p>
             </div>
             <ul class="project__tech_list">
               <li>Python</li>
+              <li>AWS Lambda</li>
             </ul>
           </div>
         </li>
-
-
-
 
         <li data-aos="flip-right">
           <div class="project__inner">
@@ -515,60 +450,22 @@
                 <i class="fa-regular fa-folder"></i>
               </div>
               <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/GoogleDorkMaster"><i class="fa-brands fa-github"></i></a>
-                  <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
+                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100" href="https://github.com/shahzaibahmedd/AWS-EC2-jenkins-pipeline"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
             <div class="project__title">
-              <h3>
-                GoogleDorkMaster
-              </h3>
+              <h3>aws-ec2-stop-jenkins-pipeline</h3>
             </div>
             <div class="project__discription">
-              <p>A collection of essential Google Dorks for security professionals and researchers. This repository is a curated set of powerful search queries to uncover sensitive information.</p>
-            </div>
-            <ul class="project__tech_list">
-              <li>HTML</li>
-            </ul>
-          </div>
-        </li>
-
-
-
-
-
-
-        <li data-aos="flip-right">
-          <div class="project__inner">
-            <div class="project__top">
-              <div class="web-icons">
-                <i class="fa-regular fa-folder"></i>
-              </div>
-              <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/AWS-EC2-jenkins-pipeline"><i class="fa-brands fa-github"></i></a>
-                  <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
-              </div>
-            </div>
-            <div class="project__title">
-              <h3>
-                aws-ec2-stop-jenkins-pipeline
-              </h3>
-            </div>
-            <div class="project__discription">
-              <p>This repository contains a Jenkins pipeline script to securely stop AWS EC2 instances using Jenkins and the AWS CLI.</p>
+              <p>Automated Jenkins pipeline script to securely manage and stop AWS EC2 workers via AWS CLI for controlled infrastructure operations.</p>
             </div>
             <ul class="project__tech_list">
               <li>Python</li>
+              <li>Jenkins</li>
             </ul>
           </div>
         </li>
-
-
-
 
         <li data-aos="flip-right">
           <div class="project__inner">
@@ -577,88 +474,20 @@
                 <i class="fa-regular fa-folder"></i>
               </div>
               <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/React-Django-Demo-app"><i class="fa-brands fa-github"></i></a>
-                  <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
+                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100" href="https://github.com/shahzaibahmedd/React-Django-Demo-app"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
             <div class="project__title">
-              <h3>
-              react_django_demo_app-main
-              </h3>
+              <h3>react_django_demo_app-main</h3>
             </div>
             <div class="project__discription">
-              <p>
-                A demo app combining React frontend with Django backend, deployed using Docker and Jenkins CI/CD pipeline for seamless integration and automation.</p>
+              <p>Full-stack demo combining a React frontend with a Django REST backend, containerized with Docker and deployed via Jenkins CI/CD.</p>
             </div>
             <ul class="project__tech_list">
               <li>React</li>
               <li>Django</li>
-            </ul>
-          </div>
-        </li>
-
-
-
-
-
-        <li data-aos="flip-right">
-          <div class="project__inner">
-            <div class="project__top">
-              <div class="web-icons">
-                <i class="fa-regular fa-folder"></i>
-              </div>
-              <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/Calculator"><i class="fa-brands fa-github"></i></a>
-                  <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                    <i class="fa-brands fa-linkedin"></i></a>
-              </div>
-            </div>
-            <div class="project__title">
-              <h3>
-                Calculator
-              </h3>
-            </div>
-            <div class="project__discription">
-              <p>Simple and efficient calculator for your everyday computations. I have made it as a beginner</p>
-            </div>
-            <ul class="project__tech_list">
-              <li>Java</li>
-            </ul>
-          </div>
-        </li>
-
-
-        <li data-aos="flip-right">
-          <div class="project__inner">
-            <div class="project__top">
-              <div class="web-icons">
-                <i class="fa-regular fa-folder"></i>
-              </div>
-              <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/Educationalweb"><i class="fa-brands fa-github"></i></a>
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="200"
-                  href="https://github.com/shahzaibahmedd/Educationalweb/"><i
-                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                      <i class="fa-brands fa-linkedin"></i></a>
-              </div>
-            </div>
-            <div class="project__title">
-              <h3>Educatioal Website</h3>
-            </div>
-            <div class="project__discription">
-              <p>Explore courses, resources, and enhance your learning journey on our educational website.</p>
-            </div>
-            <ul class="project__tech_list">
-
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JS</li>
-
+              <li>Docker</li>
             </ul>
           </div>
         </li>
@@ -670,152 +499,97 @@
                 <i class="fa-regular fa-folder"></i>
               </div>
               <div class="web-icons">
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/Image-Compressor"><i class="fa-brands fa-github"></i></a>
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="200"
-                  href="https://github.com/shahzaibahmedd/Image-Compressor"><i
-                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    <a alt="Shahzaib ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                      <i class="fa-brands fa-linkedin"></i></a>
+                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100" href="https://github.com/shahzaibahmedd"><i class="fa-brands fa-github"></i></a>
+                <a alt="Shahzaib Ahmed LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-linkedin"></i></a>
               </div>
             </div>
             <div class="project__title">
-              <h3>
-                Image Compressor
-              </h3>
+              <h3>B2B & Technical Partnerships</h3>
             </div>
             <div class="project__discription">
-              <p>This is an Image Compressor created with venella Javascript. Upload Image and get compressed one.
-                although its just a demo.</p>
+              <p>Need custom mobile reverse engineering, API/protocol analysis, or OSINT automation modules? Reach out for details, demos, and project scoping.</p>
             </div>
             <ul class="project__tech_list">
-
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JS</li>
-
+              <li>One-Off Modules</li>
+              <li>Retainers</li>
             </ul>
           </div>
         </li>
 
-
-        <li data-aos="flip-left">
-          <div class="project__inner">
-            <div class="project__top">
-              <div class="web-icons">
-                <i class="fa-regular fa-folder"></i>
-              </div>
-              <div class="web-icons">
-
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="100"
-                  href="https://github.com/shahzaibahmedd/Tic-Tac-Toe-Game"><i class="fa-brands fa-github"></i></a>
-                <a data-aos="fade" data-aos-offset="200" data-aos-delay="200" href="#tictactoe"><i
-                    class="fa-solid fa-arrow-down"></i></a>
-                    <a alt="Shahzaibahmedd LinkedIn" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up" data-aos-offset="100" data-aos-delay="300">
-                      <i class="fa-brands fa-linkedin"></i></a>
-              </div>
-            </div>
-            <div class="project__title">
-              <h3>
-                Tic Tac Toe Game
-              </h3>
-            </div>
-            <div class="project__discription">
-              <p>Classic gaming fun with a modern twist. Play and challenge your friends with Tic Tac Toe. Click above
-                <span class="highlight">arrow</span> to play now.
-              </p>
-            </div><br>
-            <ul class="project__tech_list">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JS</li>
-            </ul>
-          </div>
-        </li>
-
-      </ul><br><br><br>
-      <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd"><button>More Projects 》》Github</button></a>
+      </ul>
     </div>
   </section>
 
-  <!-- /////  contact section ///// --><br><br><br>
-  <section id="contact" class="contact">
-    <div class="container container-git">
-      <h2 data-aos="fade" data-aos-offset="200">Get in touch</h2>
-      <p data-aos="fade" data-aos-offset="200">Please give your feedback about my portfolio. Don't forget to say "<span
-          class="highlight">Hello!</span>". If possible, let's have
-        a cup of tea 🍵 together, <span class="highlight">don't forget to bring money with you 😄</span> don't worry, I
-        will pay!
-      </p><br>
-      <p style="text-align: center" data-aos="flip-down">Designed & Built By <br><b
-          style="font-weight: 600; font-size: 1rem">Shahzaib Ahmed</b>
+  <!-- ///// Contact section ///// -->
+  <section id="contact" data-aos="fade">
+    <div class="container" style="text-align: center; max-width: 650px; margin: 0 auto; padding: 80px 20px;">
+      <p class="sr_no" style="margin-bottom: 12px;">06. What's Next?</p>
+      <h2 style="color: #fafafaf8; font-size: 32px; margin-bottom: 16px;">Get In Touch</h2>
+      <p style="margin-bottom: 32px; line-height: 1.6;">
+        Open for <span class="highlight">B2B technical partnerships</span>, one-off reverse-engineering and OSINT automation modules, and authorized security assessments. Contact me directly for technical details, sample outputs, architecture overview, or availability.
       </p>
-      <!-- Social Media Icons -->
-      <div class="web-icons">
-
-        <a alt="Shahzaib ahmed web" href="https://github.com/shahzaibahmedd" data-aos="fade-up" data-aos-offset="100"
-          data-aos-delay="100"><i class="fa-brands fa-github"></i></a>
-        <a alt="Shahzaib ahmed web" href="https://www.linkedin.com/in/shahzaib-ahmed-81484b262/" data-aos="fade-up"
-          data-aos-offset="100" data-aos-delay="200"><i class="fa-brands fa-linkedin-in"></i></a>
-        <!-- <a alt="Shahzaib ahmed web" href="https://www.instagram.com/shahzaib_ahmed/" data-aos="fade-up"
-          data-aos-offset="100" data-aos-delay="300"><i class="fa-brands fa-instagram"></i></a> -->
-        <!-- <a alt="Shahzaib ahmed web" href="https://shahzaibahmedd.github.io/shahzaibahmedd" data-aos="fade-up" data-aos-offset="100"
-          data-aos-delay="400"><i class="fa-brands fa-codepen"></i></a> -->
-        <a href="mailto:shahzaibx21@gmail.com" data-aos="fade-up" data-aos-offset="100" data-aos-delay="500"><i
-            class="fa-regular fa-envelope"></i></a>
-
-      </div>
-
+      <a class="btn" href="mailto:shahzaibx21@gmail.com"><button>Contact Me</button></a>
     </div>
   </section>
-  <br><br>
-  <hr>
-  <hr>
-  <section class="fun-section" id="tictactoe">
-    <div class="game-container">
-      <h2>Tic Tac Toe</h2>
-      <div class="board" id="board">
-        <div class="cell" data-index="0"></div>
-        <div class="cell" data-index="1"></div>
-        <div class="cell" data-index="2"></div>
-        <div class="cell" data-index="3"></div>
-        <div class="cell" data-index="4"></div>
-        <div class="cell" data-index="5"></div>
-        <div class="cell" data-index="6"></div>
-        <div class="cell" data-index="7"></div>
-        <div class="cell" data-index="8"></div>
-      </div>
-      <div class="message" id="message">Player X's turn</div>
-      <button class="reset-button" onclick="resetGame()">Restart Game</button>
-    </div>
 
-    <div class="popup" id="popup">
-      <div class="popup-content">
-        <p id="winnerIcon"></p>
-        <p id="winnerName"></p>
-        <button onclick="resetGame()">Play Again</button>
-      </div>
-    </div>
-    <!-- <audio id="xSound" src="./assets/audio/x_turn_sound.mp3"></audio> -->
-    <audio id="oSound" src="./assets/audio/o_turn_sound.mp3"></audio>
-    <audio id="winSound" src="./assets/audio/win_sound.mp3"></audio>
-    <audio id="drawSound" src="./assets/audio/draw_sound.mp3"></audio>
+  <!-- ///// Footer ///// -->
+  <footer style="text-align: center; padding: 24px 16px; font-size: 13px; opacity: 0.75;">
+    <p>&copy; 2026 Shahzaib Ahmed. All rights reserved.</p>
+  </footer>
 
-  </section>
-
-  <!-- ///// JavaScript link ///// -->
-  <script src="./assets/js/script.js"></script>
-  <!-- ///// Animation CDN link ///// -->
+  <!-- Scripts -->
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
-    AOS.init({
-      offset: 200,
-      duration: 500
+    // Initialize scroll animations
+    if (typeof AOS !== 'undefined') {
+      AOS.init({ once: true });
+    }
+
+    // Hide loader once page is ready
+    window.addEventListener('load', function () {
+      const loader = document.querySelector('.loader');
+      if (loader) {
+        setTimeout(function () {
+          loader.style.opacity = '0';
+          loader.style.pointerEvents = 'none';
+          setTimeout(function () { loader.style.display = 'none'; }, 400);
+        }, 400);
+      }
+    });
+
+    // Mobile navigation toggle
+    const menuBtn = document.querySelector('.menuBtn');
+    const navMenu = document.querySelector('.nav__navigation');
+    if (menuBtn && navMenu) {
+      menuBtn.addEventListener('click', function () {
+        menuBtn.classList.toggle('active');
+        navMenu.classList.toggle('active');
+      });
+      navMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          menuBtn.classList.remove('active');
+          navMenu.classList.remove('active');
+        });
+      });
+    }
+
+    // Experience tabs switcher
+    const tabButtons = document.querySelectorAll('.spa-nav .menu-button');
+    const tabContents = document.querySelectorAll('.spa-content .tab-content');
+    tabButtons.forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = btn.getAttribute('href');
+        tabButtons.forEach(function (b) { b.classList.remove('spa--active'); });
+        tabContents.forEach(function (c) { c.classList.remove('spa--active'); });
+        btn.classList.add('spa--active');
+        const target = document.querySelector(targetId);
+        if (target) target.classList.add('spa--active');
+      });
     });
   </script>
-
 </body>
 
 </html>
 
-<!-- Designed and Developed By Shahzaib Ahmed -->
+```
